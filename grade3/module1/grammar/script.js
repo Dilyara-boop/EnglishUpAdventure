@@ -234,7 +234,7 @@ function updateHeader() {
 function renderQuestion() {
   const currentQuestion = QUESTION_BANK[state.currentIndex];
 
-  ui.questionText.textContent = currentQuestion.question;
+  EAProtect.put(ui.questionText,currentQuestion.question);
   ui.answerList.innerHTML = '';
   ui.nextBtn.classList.add('hidden');
   ui.nextBtn.textContent = state.currentIndex === QUESTION_BANK.length - 1 ? 'SEE RESULTS' : 'NEXT';
@@ -245,7 +245,7 @@ function renderQuestion() {
     const optionButton = document.createElement('button');
     optionButton.type = 'button';
     optionButton.className = 'answer-option';
-    optionButton.textContent = option;
+    EAProtect.put(optionButton,option);
     optionButton.addEventListener('click', () => {
       handleAnswer(option, optionButton);
     });
@@ -267,11 +267,11 @@ function handleAnswer(selectedOption, buttonElement) {
     optionButton.disabled = true;
     optionButton.classList.remove('is-correct', 'is-wrong');
 
-    if (optionButton.textContent === currentQuestion.correct) {
+    if (EAProtect.value(optionButton) === currentQuestion.correct) {
       optionButton.classList.add('is-correct');
     }
 
-    if (optionButton.textContent === selectedOption && selectedOption !== currentQuestion.correct) {
+    if (EAProtect.value(optionButton) === selectedOption && selectedOption !== currentQuestion.correct) {
       optionButton.classList.add('is-wrong');
     }
   });

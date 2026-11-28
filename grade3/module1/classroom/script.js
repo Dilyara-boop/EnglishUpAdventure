@@ -230,8 +230,7 @@ function showQuestion() {
   objectIcon.textContent =
     question.icon;
 
-  word.textContent =
-    question.word;
+  EAProtect.put(word,question.word);
 
   questionNumber.textContent =
     currentQuestion + 1;

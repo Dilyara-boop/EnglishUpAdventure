@@ -1,0 +1,122 @@
+
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  
+  
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Foxy Challenge | EnglishUpAdventure</title>
+  <link rel="stylesheet" href="game.css">
+</head>
+<body >
+
+<main class="game-shell">
+
+  <header class="game-header">
+    <a href="../index.html" class="back-button">← Module 2</a>
+    <div class="game-title">
+      <span>🦊</span>
+      <div>
+        <strong>Foxy Challenge</strong>
+        <small>Grade 3 • Module 2</small>
+      </div>
+    </div>
+    <div class="score-box">⭐ <span id="score">0</span></div>
+  </header>
+
+  <section id="introScreen" class="panel intro">
+  <div class="big-icon">🦊</div>
+  <span class="level-badge">LEVEL 3 • CHALLENGE</span>
+  <h1>The Mystery Adventure!</h1>
+  <p>
+    Foxy has discovered a mysterious treasure map!
+    Solve puzzles, build sentences and find hidden clues.
+    Are you ready for the adventure?
+  </p>
+  <div class="example">
+    <strong>4 exciting missions!</strong>
+    <div>Think • Discover • Build • Win!</div>
+  </div>
+  <button id="startButton" class="main-button">
+    🚀 Start Adventure
+  </button>
+</section>
+
+<section id="gameScreen" class="hidden">
+  <div class="progress-area">
+    <div class="progress-info">
+      <span id="missionNumber">Mission 1 / 4</span>
+      <span>⭐ <strong id="topScore">0</strong></span>
+    </div>
+    <div class="progress-track">
+      <div id="progressBar"></div>
+    </div>
+  </div>
+
+  <div class="panel game-card">
+    <div id="missionBadge" class="level-badge">WORD DETECTIVE</div>
+    <div class="sentence-emoji" id="questionEmoji">🔎</div>
+    <h2 id="questionText"></h2>
+    <p id="missionHint"></p>
+    <div id="wordBank" class="answers"></div>
+    <div id="builtSentence" class="example"></div>
+    <button id="checkButton" class="main-button">Check answer ✓</button>
+    <div id="feedback" class="feedback"></div>
+    <button id="nextButton" class="main-button hidden">Next →</button>
+  </div>
+</section>
+
+  <section id="gameScreen" class="hidden">
+    <div class="progress-area">
+      <div class="progress-info">
+        <span id="questionNumber">Challenge 1 / 10</span>
+        <span>⭐ <strong id="topScore">0</strong></span>
+      </div>
+      <div class="progress-track">
+        <div id="progressBar"></div>
+      </div>
+    </div>
+
+    <div class="panel game-card">
+      <div class="sentence-emoji" id="questionEmoji">👨‍👩‍👧‍👦</div>
+      <h2 id="questionText">Who is this?</h2>
+      <div id="answers" class="answers"></div>
+      <div id="feedback" class="feedback"></div>
+      <button id="nextButton" class="main-button hidden">
+        Next →
+      </button>
+    </div>
+  </section>
+
+  <section id="resultScreen" class="panel result hidden">
+  <div class="big-icon">🏆</div>
+  <h1>Mystery Solved!</h1>
+  <p id="resultMessage"></p>
+
+  <div class="final-score">
+    ⭐ <span id="finalScore">0</span> / 4
+  </div>
+
+  <div id="rewardMessage" class="reward-message"></div>
+
+  <div class="example">
+    <strong>Foxy says:</strong>
+    <div>You are a fantastic English explorer!</div>
+  </div>
+
+  <div class="result-buttons">
+    <button id="playAgainButton" class="secondary-button">
+      🔄 Play again
+    </button>
+    <a href="../index.html" class="main-button link-button">
+      Continue Adventure →
+    </a>
+  </div>
+</section>
+
+</main>
+<script src="../../../sounds.js"></script>
+<script src="../../../protect-text.js"></script><script src="game.js"></script>
+</body>
+</html>

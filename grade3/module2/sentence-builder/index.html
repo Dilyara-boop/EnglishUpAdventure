@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  
+  
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sentence Builder | EnglishUpAdventure</title>
+  <link rel="stylesheet" href="game.css">
+</head>
+
+<body >
+
+<main class="game-shell">
+
+  <header class="game-header">
+
+    <a href="../index.html" class="back-button">← Module 2</a>
+
+    <div class="game-title">
+      <span>🦊</span>
+      <div>
+        <strong>Sentence Builder</strong>
+        <small>Grade 3 • Module 2</small>
+      </div>
+    </div>
+
+    <div class="score-box">
+      ⭐ <span id="score">0</span>
+    </div>
+
+  </header>
+
+
+  <!-- START -->
+
+  <section id="introScreen" class="panel intro">
+
+    <div class="big-icon">🧩</div>
+
+    <span class="level-badge">LEVEL 2 • MEDIUM</span>
+
+    <h1>Build the sentence!</h1>
+
+    <p>
+      Foxy mixed up the words!
+      Tap the words in the correct order
+      and help him build the sentences.
+    </p>
+
+    <div class="example">
+      <strong>Example:</strong>
+      <div>This → is → my → sister.</div>
+    </div>
+
+    <button id="startButton" class="main-button">
+      🚀 Start Building
+    </button>
+
+  </section>
+
+
+  <!-- GAME -->
+
+  <section id="gameScreen" class="hidden">
+
+    <div class="progress-area">
+
+      <div class="progress-info">
+        <span id="questionNumber">Sentence 1 / 10</span>
+        <span>⭐ <strong id="topScore">0</strong></span>
+      </div>
+
+      <div class="progress-track">
+        <div id="progressBar"></div>
+      </div>
+
+    </div>
+
+
+    <div class="panel game-card">
+
+      <div class="sentence-emoji" id="sentenceEmoji">👧</div>
+
+      <p class="instruction">
+        Tap the words in the correct order
+      </p>
+
+
+      <div id="sentenceArea" class="sentence-area">
+        <span class="placeholder">
+          Your sentence will appear here...
+        </span>
+      </div>
+
+
+      <div id="wordBank" class="word-bank"></div>
+
+
+      <div id="feedback" class="feedback"></div>
+
+
+      <div class="controls">
+
+        <button id="clearButton" class="secondary-button">
+          ↩ Clear
+        </button>
+
+        <button id="checkButton" class="main-button">
+          ✓ Check
+        </button>
+
+        <button id="nextButton"
+                class="main-button hidden">
+          Next →
+        </button>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- RESULT -->
+
+  <section id="resultScreen" class="panel result hidden">
+
+    <div class="big-icon">🏆</div>
+
+    <h1>Fantastic!</h1>
+
+    <p id="resultMessage"></p>
+
+    <div class="final-score">
+      ⭐ <span id="finalScore">0</span> / 10
+    </div>
+
+    <div id="rewardMessage" class="reward-message"></div>
+
+    <div class="result-buttons">
+
+      <button id="playAgainButton"
+              class="secondary-button">
+        🔄 Play again
+      </button>
+
+      <a href="../index.html"
+         class="main-button link-button">
+        Continue adventure →
+      </a>
+
+    </div>
+
+  </section>
+
+</main>
+<script src="../../../sounds.js"></script>
+<script src="../../../protect-text.js"></script><script src="game.js"></script>
+
+</body>
+</html>

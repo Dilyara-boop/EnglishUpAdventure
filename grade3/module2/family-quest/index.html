@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  
+  
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Family Quest | EnglishUpAdventure</title>
+  <link rel="stylesheet" href="game.css">
+</head>
+
+<body >
+
+  <main class="game-shell">
+
+    <header class="game-header">
+      <a href="../index.html" class="back-button">← Module 2</a>
+
+      <div class="game-title">
+        <span>🦊</span>
+        <div>
+          <strong>Family Quest</strong>
+          <small>Grade 3 • Module 2</small>
+        </div>
+      </div>
+
+      <div class="score-box">
+        ⭐ <span id="score">0</span>
+      </div>
+    </header>
+
+
+    <section class="intro" id="introScreen">
+
+      <div class="big-icon">👨‍👩‍👧‍👦</div>
+
+      <span class="level-badge">LEVEL 1 • EASY</span>
+
+      <h1>Foxy's Family Quest</h1>
+
+      <p>
+        Foxy has lost the names on his family tree.
+        Can you help him find the correct family words?
+      </p>
+
+      <div class="words-preview">
+        <span>mummy</span>
+        <span>daddy</span>
+        <span>sister</span>
+        <span>brother</span>
+        <span>grandma</span>
+        <span>grandpa</span>
+        <span>aunt</span>
+        <span>uncle</span>
+        <span>cousin</span>
+      </div>
+
+      <button id="startButton" class="main-button">
+        🚀 Start Quest
+      </button>
+
+    </section>
+
+
+    <section class="quiz hidden" id="quizScreen">
+
+      <div class="quest-top">
+
+        <span id="questionNumber">Question 1 / 10</span>
+
+        <div class="mini-progress">
+          <div id="progressBar"></div>
+        </div>
+
+      </div>
+
+
+      <div class="question-card">
+
+        <div class="question-emoji" id="questionEmoji">
+          👩
+        </div>
+
+        <p class="question-label">
+          Choose the correct word
+        </p>
+
+        <h2 id="questionText">
+          Who is this?
+        </h2>
+
+        <div class="answers" id="answers"></div>
+
+        <div class="feedback" id="feedback"></div>
+
+        <button id="nextButton"
+                class="main-button hidden">
+          Next →
+        </button>
+
+      </div>
+
+    </section>
+
+
+    <section class="result hidden" id="resultScreen">
+
+      <div class="big-icon">🏆</div>
+
+      <h1>Quest Complete!</h1>
+
+      <p class="result-message" id="resultMessage"></p>
+
+      <div class="final-score">
+        ⭐ <span id="finalScore">0</span> / 10
+      </div>
+
+      <div class="reward-message" id="rewardMessage"></div>
+
+      <div class="result-buttons">
+
+        <button id="playAgainButton"
+                class="secondary-button">
+          🔄 Play again
+        </button>
+
+        <a href="../index.html"
+           class="main-button link-button">
+          Continue adventure →
+        </a>
+
+      </div>
+
+    </section>
+
+  </main>
+  <script src="../../../sounds.js"></script>
+  <script src="../../../protect-text.js"></script><script src="game.js"></script>
+
+</body>
+</html>
