@@ -296,8 +296,8 @@ function renderProgress() {
   if (coinCount) coinCount.textContent = state.coins;
   if (starCount) starCount.textContent = state.stars;
 
-  progressText.textContent = `${completedCount} / 3 games completed`;
-  progressPercent.textContent = `${Math.round(progress)}%`;
+  if (progressText) progressText.textContent = `${completedCount} / 3 games completed`;
+  if (progressPercent) progressPercent.textContent = `${Math.round(progress)}%`;
   if (progressFill) progressFill.style.width = `${progress}%`;
 
   questItems.forEach(item => {
@@ -346,7 +346,7 @@ function renderProgress() {
 
   if (completedCount === 3) {
     state.rewardUnlocked = true;
-    treasureMessage.textContent = 'TREASURE UNLOCKED!';
+    if (treasureMessage) treasureMessage.textContent = 'TREASURE UNLOCKED!';
     if (treasureState) treasureState.textContent = '✅ UNLOCKED';
     if (treasureChest) treasureChest.classList.add('is-unlocked');
     if (openSecretBtn) {
@@ -355,7 +355,7 @@ function renderProgress() {
       openSecretBtn.disabled = false;
     }
   } else {
-    treasureMessage.textContent = 'Complete all 3 games to unlock Foxy\'s Secret Treasure!';
+    if (treasureMessage) treasureMessage.textContent = 'Complete all 3 games to unlock Foxy\'s Secret Treasure!';
     if (treasureState) treasureState.textContent = '🔒 LOCKED';
     if (treasureChest) treasureChest.classList.remove('is-unlocked');
     if (openSecretBtn) {
@@ -379,6 +379,7 @@ function renderGrade(grade) {
   const moduleTitle = document.getElementById('moduleTitle');
   const moduleNote = document.getElementById('moduleNote');
   const gradeFiveContent = document.getElementById('gradeFiveContent');
+
   if (!moduleGrid || !GRADE_MODULES[grade]) return;
 
   document.querySelectorAll('.grade-tab').forEach(tab => {
@@ -389,23 +390,27 @@ function renderGrade(grade) {
 
   gradeLabel.textContent = `Spotlight ${grade}`;
   moduleTitle.textContent = `Grade ${grade} modules`;
-  moduleNote.textContent = 'Module 1 is ready to play';
-  gradeFiveContent.classList.toggle('is-hidden', grade !== 5);
+
+
+  moduleNote.textContent = `All ${GRADE_MODULES[grade].length} modules are ready to play`;
+
   moduleGrid.innerHTML = GRADE_MODULES[grade].map((title, index) => {
-    const ready = index === 0;
-    const target = grade === 3 ? 'grade3/module1/index.html' : grade === 4 ? 'grade4/module1/index.html' : '#games';
+    const ready = true;
+    const target = `grade${grade}/module${index + 1}/index.html`;
+
     return `<article class="module-card${ready ? ' is-ready' : ''}">
       <span class="module-card__number">Module ${index + 1}</span>
       <h3>${title}</h3>
-      <p>${ready ? 'Vocabulary, grammar and classroom games' : 'New games will be added here'}</p>
+      <p>${ready ? 'Ready to play with Foxy!' : 'New games will be added here'}</p>
       <span class="module-card__status">${ready ? '✓ Ready to play' : '🔒 Coming soon'}</span>
       ${ready ? `<a class="module-card__play" href="${target}">OPEN MODULE</a>` : ''}
     </article>`;
   }).join('');
 
-  try { localStorage.setItem('englishAdventureGrade', String(grade)); } catch (error) {}
+  try {
+    localStorage.setItem('englishAdventureGrade', String(grade));
+  } catch (error) {}
 }
-
 window.FoxyProgress = {
   state,
   saveState,
@@ -426,7 +431,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const nameInput = document.getElementById('playerNameInput');
   const playerNameLabel = document.getElementById('playerNameLabel');
   const changeNameBtn = document.getElementById('changeNameBtn');
-  sessionStorage.removeItem('englishAdventurePlayerName');
+
 
   function showNameForm() {
     nameWelcome.classList.remove('hidden');
@@ -434,8 +439,9 @@ document.addEventListener('DOMContentLoaded', () => {
     window.setTimeout(() => nameInput.focus(), 50);
   }
 
-  playerNameLabel.textContent = 'Player';
-  showNameForm();
+  const existingName = sessionStorage.getItem('englishAdventurePlayerName');
+  playerNameLabel.textContent = existingName || 'Player';
+  if (!existingName) showNameForm();
   changeNameBtn.addEventListener('click', showNameForm);
   nameForm.addEventListener('submit', event => {
     event.preventDefault();

@@ -1,19 +1,21 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" >
   <head>
+  
+  
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>English Adventure</title>
+    <title>EnglishUpAdventure</title>
     <link rel="icon" type="image/png" href="assets/images/dilyara-icon.png" />
     <link rel="stylesheet" href="styles.css" />
   </head>
-  <body>
+  <body >
     <div class="page-shell">
       <header class="topbar">
         <div class="brand-block">
           <div class="brand-mark">✦</div>
           <div class="brand-copy">
-            <strong>English Adventure</strong>
+            <strong>EnglishUpAdventure</strong>
           </div>
         </div>
 
@@ -34,7 +36,7 @@
       </header>
 
       <main class="main-content">
-        <section class="hero-banner" aria-label="English Adventure with Foxy">
+        <section class="hero-banner" aria-label="EnglishUpAdventure with Foxy">
           <div class="hero-image-frame hero-image-frame--branded">
             <img src="assets/images/teacher-adventure-hero.png" alt="English teacher and Foxy invite children on an English adventure" />
             <div class="hero-copy">
@@ -62,128 +64,18 @@
         <section id="moduleExplorer" class="module-explorer" aria-live="polite">
           <div class="module-explorer__head">
             <div><span class="eyebrow" id="selectedGradeLabel">Spotlight 5</span><h2 id="moduleTitle">Grade 5 modules</h2></div>
-            <span class="module-note" id="moduleNote">Module 1 is ready to play</span>
+            <span class="module-note" id="moduleNote">Module 1 and Module 2 are ready to play</span>
           </div>
           <div class="module-grid" id="moduleGrid"></div>
         </section>
 
-        <div id="gradeFiveContent">
-        <section id="games" class="game-picker">
-          <div class="picker-header">
-            <h2>Choose Your Adventure!</h2>
-          </div>
-
-          <div class="game-grid">
-            <article class="game-card game-card--blue">
-              <div class="card-illustration card-illustration--blue" aria-hidden="true">
-                <span class="mini-icon">📚</span>
-                <span class="mini-icon">✏️</span>
-                <span class="mini-icon">🧩</span>
-              </div>
-              <h3>Vocabulary Memory</h3>
-              <p>Match words and pictures!</p>
-              <div class="reward-line">🪙 Up to 100 Fox Coins</div>
-              <a href="games/memory/index.html" class="btn btn--play btn--blue">PLAY</a>
-            </article>
-
-            <article class="game-card game-card--green">
-              <div class="card-illustration card-illustration--green" aria-hidden="true">
-                <span class="mini-icon">📘</span>
-                <span class="mini-icon">✅</span>
-                <span class="mini-icon">✏️</span>
-              </div>
-              <h3>Grammar Challenge</h3>
-              <p>Choose the correct answer!</p>
-              <div class="reward-line">🪙 Up to 100 Fox Coins</div>
-              <a href="games/grammar/index.html" class="btn btn--play btn--green">PLAY</a>
-            </article>
-
-            <article class="game-card game-card--orange">
-              <div class="card-illustration card-illustration--orange" aria-hidden="true">
-                <span class="mini-icon">🏫</span>
-                <span class="mini-icon">🎒</span>
-                <span class="mini-icon">🧑‍🏫</span>
-              </div>
-              <h3>Foxy's Classroom</h3>
-              <p>Help Foxy prepare the classroom!</p>
-              <div class="reward-line">🪙 Up to 100 Fox Coins</div>
-              <a href="games/classroom/index.html" class="btn btn--play btn--orange">PLAY</a>
-            </article>
-          </div>
-        </section>
-
-        <section class="adventure-panel">
-          <div class="panel-header">
-            <h2>FOXY'S TREASURE HUNT</h2>
-            <button id="resetProgressBtn" class="reset-btn" type="button">Reset Progress</button>
-          </div>
-
-          <div class="progress-head">
-            <span id="progressText">0 / 3 games completed</span>
-            <span id="progressPercent">0%</span>
-          </div>
-
-          <div class="progress-bar" aria-label="Progress bar">
-            <div id="progressFill" class="progress-fill"></div>
-          </div>
-
-          <div class="quest-list">
-            <div class="quest-item" data-game="memory">
-              <span class="quest-name">Vocabulary</span>
-              <span class="quest-status">○</span>
-            </div>
-            <div class="quest-item" data-game="grammar">
-              <span class="quest-name">Grammar</span>
-              <span class="quest-status">○</span>
-            </div>
-            <div class="quest-item" data-game="classroom">
-              <span class="quest-name">Classroom</span>
-              <span class="quest-status">○</span>
-            </div>
-            <div class="quest-item quest-item--treasure">
-              <span class="quest-name">Treasure</span>
-              <span class="quest-status">🔒</span>
-            </div>
-          </div>
-        </section>
-
-        <section id="treasure" class="treasure-panel">
-          <div class="treasure-box">
-            <div class="treasure-box__header">
-              <span class="treasure-label">FOXY'S SECRET TREASURE</span>
-            </div>
-
-            <div class="treasure-chest-wrap">
-              <img
-                src="assets/images/treasure-chest.png"
-                alt="Foxy's Secret Treasure"
-                class="treasure-chest-image"
-                id="treasureChest"
-              />
-            </div>
-
-            <p id="treasureMessage">Complete all 3 games to unlock Foxy's Secret Treasure!</p>
-            <div class="status-row">
-              <span class="status-pill" id="treasureState">🔒 LOCKED</span>
-            </div>
-
-            <div class="treasure-indicators">
-              <span class="indicator" data-game="memory">Vocabulary <strong>🔒</strong></span>
-              <span class="indicator" data-game="grammar">Grammar <strong>🔒</strong></span>
-              <span class="indicator" data-game="classroom">Classroom <strong>🔒</strong></span>
-            </div>
-
-            <button id="openSecretBtn" class="btn btn--gold hidden" type="button">OPEN TREASURE</button>
-          </div>
-        </section>
-        </div>
       </main>
     </div>
 
     <div id="nameWelcome" class="name-welcome hidden" role="dialog" aria-modal="true" aria-labelledby="nameWelcomeTitle">
       <form id="nameForm" class="name-card">
         <div class="name-card__characters">🦊 ✨</div>
-        <span class="eyebrow">Welcome to English Adventure!</span>
+        <span class="eyebrow">Welcome to EnglishUpAdventure!</span>
         <h2 id="nameWelcomeTitle">What's your name?</h2>
         <p>Foxy will remember you and put your name on the certificate.</p>
         <label for="playerNameInput">Your name</label>
