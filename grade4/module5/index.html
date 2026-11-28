@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  
+  
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Grade 4 · Module 5 | EnglishUpAdventure</title>
+  <link rel="stylesheet" href="../../styles.css" />
+  <link rel="stylesheet" href="module.css" />
+</head>
+<body >
+  <main class="module-page">
+    <a class="module-back" href="../../index.html">← Choose another grade</a>
+    <section class="module-hero">
+      <div>
+        <span class="module-label">Spotlight 4 · Module 5</span>
+        <h1>Where Were You Yesterday?</h1>
+        <p>Explore new words, practise English and complete three adventures with Foxy.</p>
+      </div>
+      <img src="../../assets/images/foxy.png" alt="Foxy" />
+    </section>
+    <section class="module-games" aria-label="Module 5 games"><article class="module-game module-game--blue"><span class="module-game__icon">📍</span><small>Game 1</small><h2>Place Match</h2><p>Match the picture to the place.</p><a href="place-match/index.html">PLAY</a></article><article class="module-game module-game--purple"><span class="module-game__icon">🕰️</span><small>Game 2</small><h2>Yesterday Builder</h2><p>Put the words in order.</p><a href="yesterday-builder/index.html">PLAY</a></article><article class="module-game module-game--orange"><span class="module-game__icon">🔎</span><small>Game 3</small><h2>Time Detective</h2><p>Choose the correct word.</p><a href="time-detective/index.html">PLAY</a></article></section>
+    <section class="module-treasure" aria-labelledby="treasureTitle">
+      <div>
+        <span class="module-label">Foxy's reward</span>
+        <h2 id="treasureTitle">Secret Treasure</h2>
+        <p id="grade4TreasureMessage">Complete all 3 games to unlock the treasure!</p>
+        <div class="treasure-progress" id="grade4TreasureProgress">0 / 3 games completed</div>
+        <a id="grade4TreasureButton" class="treasure-button is-locked" href="../../reward/index.html?grade=4&amp;module=5" aria-disabled="true">🔒 LOCKED</a>
+      </div>
+      <img id="grade4TreasureChest" src="../../assets/images/treasure-chest.png" alt="Foxy's secret treasure chest" />
+    </section>
+  </main>
+  <script src="module.js"></script>
+</body>
+</html>

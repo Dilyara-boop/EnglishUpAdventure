@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  
+  
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Grade 4 · Module 2 | EnglishUpAdventure</title>
+  <link rel="stylesheet" href="../../styles.css" />
+  <link rel="stylesheet" href="module.css" />
+</head>
+<body >
+  <main class="module-page">
+    <a class="module-back" href="../../index.html">← Choose another grade</a>
+    <section class="module-hero">
+      <div>
+        <span class="module-label">Spotlight 4 · Module 2</span>
+        <h1>A Working Day!</h1>
+        <p>Practise jobs, daily routines and English with Foxy.</p>
+      </div>
+      <img src="../../assets/images/foxy.png" alt="Foxy" />
+    </section>
+    <section class="module-games" aria-label="Module 2 games">
+      <article class="module-game module-game--blue"><span class="module-game__icon">💼</span><small>Game 1</small><h2>Foxy’s Job Quest</h2><p>Explore jobs and workplaces.</p><a href="job-quest/index.html">PLAY</a></article>
+      <article class="module-game module-game--purple"><span class="module-game__icon">🕒</span><small>Game 2</small><h2>A Busy Day</h2><p>Practise daily routines.</p><a href="busy-day/index.html">PLAY</a></article>
+      <article class="module-game module-game--orange"><span class="module-game__icon">🏘️</span><small>Game 3</small><h2>Foxy’s Town Mission</h2><p>Complete the adventure!</p><a href="town-mission/index.html">PLAY</a></article>
+    </section>
+    <section class="module-treasure" aria-labelledby="treasureTitle">
+      <div>
+        <span class="module-label">Foxy's reward</span>
+        <h2 id="treasureTitle">Secret Treasure</h2>
+        <p id="grade3TreasureMessage">Complete all 3 games to unlock the treasure!</p>
+        <div class="treasure-progress" id="grade3TreasureProgress">0 / 3 games completed</div>
+        <a id="grade3TreasureButton" class="treasure-button is-locked" href="../../reward/index.html?grade=4&amp;module=2" aria-disabled="true">🔒 LOCKED</a>
+      </div>
+      <img id="grade3TreasureChest" src="../../assets/images/treasure-chest.png" alt="Foxy's secret treasure chest" />
+    </section>
+  </main>
+  <script src="module.js"></script>
+</body>
+</html>

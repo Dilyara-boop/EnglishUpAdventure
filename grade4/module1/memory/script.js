@@ -277,12 +277,13 @@ function createCardElement(card) {
       <span class="memory-card__face memory-card__front">⭐</span>
       <span class="memory-card__face memory-card__back">
         ${card.type === 'word'
-          ? `<span class="memory-card__word">${card.name}</span>`
+          ? `<span class="memory-card__word"></span>`
           : `<span class="memory-card__emoji">${card.emoji}</span>`}
       </span>
     </span>
   `;
 
+  if(card.type==='word') EAProtect.put(cardButton.querySelector('.memory-card__word'),card.name);
   cardButton.addEventListener('click', () => handleCardClick(cardButton, card));
   return cardButton;
 }

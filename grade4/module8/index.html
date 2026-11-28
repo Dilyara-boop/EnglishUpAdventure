@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Grade 4 · Module 8 | EnglishUpAdventure</title>
+<link href="../../styles.css" rel="stylesheet"/>
+<link href="module.css" rel="stylesheet"/>
+</head>
+<body>
+<main class="module-page">
+<a class="module-back" href="../../index.html">← Choose another grade</a>
+<section class="module-hero">
+<div>
+<span class="module-label">Spotlight 4 · Module 8</span>
+<h1>Places to Go!</h1>
+<p>Explore new words, practise English and complete three adventures with Foxy.</p>
+</div>
+<img alt="Foxy" src="../../assets/images/foxy.png"/>
+</section>
+<section aria-label="Module 8 games" class="module-games"><article class="module-game module-game--blue"><span class="module-game__icon">📸</span><small>Game 1</small><h2>Travel Explorer</h2><p>Choose the travel word.</p><a href="travel-explorer/index.html">PLAY</a></article><article class="module-game module-game--purple"><span class="module-game__icon">🧩</span><small>Game 2</small><h2>Holiday Planner</h2><p>Put the words in order.</p><a href="holiday-planner/index.html">PLAY</a></article><article class="module-game module-game--orange"><span class="module-game__icon">🔎</span><small>Game 3</small><h2>Travel Challenge</h2><p>Read the travel clues.</p><a href="travel-challenge/index.html">PLAY</a></article></section>
+<section aria-labelledby="treasureTitle" class="module-treasure">
+<div>
+<span class="module-label">Foxy's reward</span>
+<h2 id="treasureTitle">Secret Treasure</h2>
+<p id="grade4TreasureMessage">Complete all 3 games to unlock the treasure!</p>
+<div class="treasure-progress" id="grade4TreasureProgress">0 / 3 games completed</div>
+<a aria-disabled="true" class="treasure-button is-locked" href="../../reward/index.html?grade=4&amp;module=8" id="grade4TreasureButton">🔒 LOCKED</a>
+</div>
+<img alt="Foxy's secret treasure chest" id="grade4TreasureChest" src="../../assets/images/treasure-chest.png"/>
+</section>
+</main>
+<script src="module.js"></script>
+</body>
+</html>

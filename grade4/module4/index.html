@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  
+  
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Grade 4 · Module 4 | EnglishUpAdventure</title>
+  <link rel="stylesheet" href="../../styles.css" />
+  <link rel="stylesheet" href="module.css" />
+</head>
+<body >
+  <main class="module-page">
+    <a class="module-back" href="../../index.html">← Choose another grade</a>
+    <section class="module-hero">
+      <div>
+        <span class="module-label">Spotlight 4 · Module 4</span>
+        <h1>At the Zoo!</h1>
+        <p>Explore new words, practise English and complete three adventures with Foxy.</p>
+      </div>
+      <img src="../../assets/images/foxy.png" alt="Foxy" />
+    </section>
+    <section class="module-games" aria-label="Module 4 games"><article class="module-game module-game--blue"><span class="module-game__icon">🦁</span><small>Game 1</small><h2>Zoo Safari</h2><p>Match the animal to the picture.</p><a href="zoo-safari/index.html">PLAY</a></article><article class="module-game module-game--purple"><span class="module-game__icon">📸</span><small>Game 2</small><h2>Action Camera</h2><p>Build sentences about what animals are doing.</p><a href="action-camera/index.html">PLAY</a></article><article class="module-game module-game--orange"><span class="module-game__icon">🎤</span><small>Game 3</small><h2>Zoo Reporter</h2><p>Choose the correct form to finish each report.</p><a href="zoo-reporter/index.html">PLAY</a></article></section>
+    <section class="module-treasure" aria-labelledby="treasureTitle">
+      <div>
+        <span class="module-label">Foxy's reward</span>
+        <h2 id="treasureTitle">Secret Treasure</h2>
+        <p id="grade4TreasureMessage">Complete all 3 games to unlock the treasure!</p>
+        <div class="treasure-progress" id="grade4TreasureProgress">0 / 3 games completed</div>
+        <a id="grade4TreasureButton" class="treasure-button is-locked" href="../../reward/index.html?grade=4&amp;module=4" aria-disabled="true">🔒 LOCKED</a>
+      </div>
+      <img id="grade4TreasureChest" src="../../assets/images/treasure-chest.png" alt="Foxy's secret treasure chest" />
+    </section>
+  </main>
+  <script src="module.js"></script>
+</body>
+</html>
